@@ -1,7 +1,7 @@
 # Hi there, I'm VINAYAK 👋
 
 🎓 Pursuing MCA @ SBUP with rich interest in Data Science and Analytics.<br>
-Exploring RAG, LLMs & Generative AI 🤖
+Exploring RAG, MCP, Hugging Face, LLMs & Generative AI 🤖
 
 
 ## 🌐 Socials:
